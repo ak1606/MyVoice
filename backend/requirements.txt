@@ -1,0 +1,44 @@
+# MyVoice - Personalized Multilingual Speech Translation System
+# Requirements file
+
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# PyTorch - Install appropriate version for your system
+# For CUDA: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+# For CPU only: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# Speech Processing
+openai-whisper==20231117
+speechbrain==1.0.0
+
+# Translation
+transformers>=4.36.0
+sentencepiece>=0.1.99
+sacremoses>=0.1.1
+
+# TTS - Coqui TTS
+# Note: Install this separately with: pip install TTS --no-deps
+# TTS>=0.22.0
+
+# Audio Processing
+librosa>=0.10.1
+soundfile>=0.12.1
+pydub>=0.25.1
+numpy>=1.22.3
+scipy>=1.11.0
+
+# Utilities
+python-dotenv>=1.0.0
+aiofiles>=23.2.1
+pydantic>=2.5.0
+httpx>=0.26.0
+
+# FFmpeg is required - install separately:
+# Windows: choco install ffmpeg OR download from https://ffmpeg.org/download.html
+# Linux: sudo apt install ffmpeg
+# macOS: brew install ffmpeg

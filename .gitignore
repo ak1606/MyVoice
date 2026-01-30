@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+backend/storage/embeddings/*.npy
+backend/storage/reference_audio/*.wav
+backend/temp_audio/*
+!backend/temp_audio/.gitkeep
+!backend/storage/embeddings/.gitkeep
+!backend/storage/reference_audio/.gitkeep
+
+# Model cache (all models saved to D:\PROJECTS\MyVoice\backend\models)
+backend/models/
+pretrained_models/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_output_*.wav
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Documentation (keep only README.md)
+*.md
+!README.md
+*.txt
+!requirements.txt
